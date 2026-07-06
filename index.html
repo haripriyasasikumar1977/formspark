@@ -200,18 +200,6 @@ const response=await fetch(form.action,{
 method:"POST",
 body:data
 });
-
-if(response.ok){
-
-document.getElementById("successMessage").style.display="block";
-form.reset();
-
-}else{
-
-alert("Submission Failed.");
-
-}
-
 });
 
 </script>
